@@ -24,13 +24,14 @@ If there are changes, perform a **Deep Code Review** based on these criteria:
 
 ## 4. Present Results
 
-Present the findings in this specific format:
+Present the findings in this specific format, group the summary by file sorted by line number.
+Split the detailed findings with a horizontal line and some spaces.
 
 ### 📊 Review Summary
 
-| File | Risk Level | Primary Concern |
-| :--- | :--- | :--- |
-| `filename.ext` | 🔴 High / 🟡 Med / 🟢 Low | Short description |
+| File | Line | Risk Level | Primary Concern |
+| :--- | :--- | :--- | :--- |
+| `filename.ext` | <line number> |🔴 High / 🟡 Med / 🟢 Low | Short description |
 
 ### 🔍 Detailed Findings
 
