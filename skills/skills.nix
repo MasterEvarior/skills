@@ -1,7 +1,7 @@
 { fetchHelpers, ... }:
 let
   claude = {
-    smallModel = "Claude Haiku 4.5";
+    smallModel = "Sonnet 5.5";
   };
   addCompatibility = set: { compatibility = "opencode"; } // set;
   addCompatibility' = addCompatibility { };
